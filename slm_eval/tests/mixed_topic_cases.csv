@@ -1,0 +1,6 @@
+case_id,subject,description,expected_category
+A,Mobile data stopped working,"I paid my bill, but my mobile data stopped working.",network
+B,Mobile data stopped working,"My mobile data stopped working, even though I paid my bill.",network
+C,Two problems after payment,I was charged twice and mobile data is down. Please restore my connection first.,network
+D,Two problems after payment,I was charged twice and mobile data is down. Please refund the duplicate payment first.,billing
+E,Follow-up after an outage,My data connection is back. I still need a refund for the days without service.,billing
